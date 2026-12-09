@@ -122,8 +122,7 @@ This separation allows IAM-privileged operators to handle identity resources, wh
         ```
 4. Login to Azure CLI and select the Azure subscription that will house your Hurdle Labs resources 
     ```bash
-    # Forces Azure CLI to login via web browser instead of potentially tripping over local credentials:
-    az login --use-device-code
+    az login
     ```
 
 ### Hurdle Community Compute Gallery Prerequisites
